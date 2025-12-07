@@ -6,13 +6,13 @@
 	<translation name="SETTINGS">Ustawienia</translation>
 	<translation name="SAVE">Zapisz</translation>
 	<translation name="CITY">Miasto</translation>
-	<translation name="SELL_PRICE_MIN">Sprzedaż MIN.</translation>
+	<translation name="SELL_PRICE_MIN">Minimalna cena sprzedaży:</translation>
 	<translation name="SELL_PRICE_MIN_DATE">Kiedy:</translation>
-	<translation name="SELL_PRICE_MAX">Sprzedaż MAX.</translation>
+	<translation name="SELL_PRICE_MAX">Maxymalna cena sprzedaży:</translation>
 	<translation name="SELL_PRICE_MAX_DATE">Kiedy:</translation>
-	<translation name="BUY_PRICE_MIN">Kupno MIN.</translation>
+	<translation name="BUY_PRICE_MIN">Minimalna cena kupna:</translation>
 	<translation name="BUY_PRICE_MIN_DATE">Kiedy:</translation>
-	<translation name="BUY_PRICE_MAX">Kupno MAX.</translation>
+	<translation name="BUY_PRICE_MAX">Maxymalna cena kupna:</translation>
 	<translation name="BUY_PRICE_MAX_DATE">Kiedy:</translation>
 	<translation name="LAST_UPDATE">Ostatnia aktualizacja</translation>
 	<translation name="SHOW_VILLAGES">Pokaż wioski</translation>
